@@ -6,3 +6,4 @@ python-dotenv
 pypdf
 sentence-transformers
 langchain_huggingface
+rank_bm25
